@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>noctil bistro</title>
+    <script type="module" crossorigin src="./assets/bistro-CHGvIUw2.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/random-CedDy9aL.js">
+    <link rel="modulepreload" crossorigin href="./assets/page-Cv7tu-82.js">
+    <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-BjaGvawY.js">
+    <link rel="modulepreload" crossorigin href="./assets/ClusteredLighting-DMl798fc.js">
+    <link rel="modulepreload" crossorigin href="./assets/extras-3gYgVTIn.js">
+    <link rel="stylesheet" crossorigin href="./assets/page-DSd9fZJo.css">
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="hud" aria-hidden="true"></div>
+    <aside id="panel">
+      <header>
+        <strong>noctil</strong> bistro
+        <button id="toggle" type="button" aria-expanded="true">Hide</button>
+      </header>
+      <div id="panel-body">
+        <form id="controls">
+          <label>Lighting
+            <select name="mode">
+              <option value="noctil">noctil</option>
+              <option value="noctil-ref">noctil (no culling)</option>
+              <option value="clustered">ClusteredLighting</option>
+            </select>
+          </label>
+          <label>Max pixel ratio
+            <select name="dpr"><option>1</option><option>1.5</option><option>2</option></select>
+          </label>
+          <label>Bloom
+            <select name="bloom"><option value="1">on</option><option value="0">off</option></select>
+          </label>
+        </form>
+        <p><a href="./">Light stress test</a> · <a href="city.html">City</a></p>
+        <p class="credit">Scene: <a href="https://developer.nvidia.com/orca/amazon-lumberyard-bistro">Amazon Lumberyard Bistro</a>, Amazon Lumberyard, from the NVIDIA Open Research Content Archive (ORCA), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Changed: geometry compressed with Draco, textures with KTX2. Lights and moving props added at run time.</p>
+      </div>
+    </aside>
+    <dialog id="device-lost" aria-labelledby="lost-title">
+      <strong id="lost-title">Rendering stopped</strong>
+      <p>The GPU connection was lost. Reload the scene to continue.</p>
+      <button type="button" autofocus>Reload Bistro</button>
+    </dialog>
+  </body>
+</html>

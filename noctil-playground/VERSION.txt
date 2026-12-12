@@ -1,0 +1,2 @@
+b7fafe7 2026-12-12
+Build of the noctil playground (github.com/lupodevelop/noctil, MIT OR Apache-2.0) with the wasm of @noctil/three 0.1.0-alpha.2 (the Rust core differs only by a comment). Hosted to collect device reports; not an official build.
