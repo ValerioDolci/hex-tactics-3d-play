@@ -1,6 +1,6 @@
 # hex-tactics 3D — playable demo
 
-Build only. hex-tactics in 3D at night: the real game rules, AI and characters (24 × 14 hexes,
+Build only — source: https://github.com/ValerioDolci/hex-tactics-3d . hex-tactics in 3D at night: the real game rules, AI and characters (24 × 14 hexes,
 7-hex unit bases), rendered with three.js r187 on WebGPU and lit by
 [noctil](https://github.com/lupodevelop/noctil) (0.1.0-alpha.2).
 
